@@ -6,4 +6,4 @@ related_posts: false
 ---
 
 <i class="fa-solid fa-trophy"></i>
-Our EcoGaze paper, collaborated with Prof. [Yapeng Tian](https://www.yapengtian.com/), received the Best Paper Award from the GAZE workshop at CVPR 2026.
+Our EcoGaze paper, led by Prof. [Yapeng Tian](https://www.yapengtian.com/), received the Best Paper Award from the GAZE workshop at CVPR 2026.
